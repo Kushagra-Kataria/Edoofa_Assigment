@@ -1,0 +1,22 @@
+{
+  "team_members": [
+    {
+      "phone": "919876543210",
+      "name": "Amit Kumar",
+      "role": "mentor"
+    },
+    {
+      "phone": "919876543211",
+      "name": "Priya Sharma",
+      "role": "counselor"
+    }
+  ],
+  "students": {
+    "Edoofa - John Doe": {
+      "phone": "254712345678"
+    },
+    "Edoofa - Jane Smith": {
+      "phone": "233501234567"
+    }
+  }
+}

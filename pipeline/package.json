@@ -1,0 +1,22 @@
+{
+  "name": "edoofa-voice-note-realtime-scraper",
+  "version": "1.0.0",
+  "description": "WhatsApp voice note scraper that posts incoming media to the pipeline webhook",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.26.0",
+    "qrcode-terminal": "^0.12.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.4.0"
+  },
+  "keywords": [
+    "whatsapp",
+    "voice-notes",
+    "fastapi",
+    "webhook"
+  ],
+  "license": "ISC"
+}
